@@ -250,11 +250,18 @@ export default function App() {
           >
             <source src="./sodi-viodeo-hero.mp4" type="video/mp4" />
           </video>
-          <img
+          <video
             className="hero-mobile-img"
-            src="./images/hero-mobile-sodi.jpg"
-            alt="Camioneta ejecutiva SODI de Occidente en los campos de agave de Tequila, Jalisco"
-          />
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="./images/hero-mobile-sodi.jpg"
+            aria-label="Camioneta ejecutiva SODI de Occidente en los campos de agave de Tequila, Jalisco"
+          >
+            <source src="./sodi-video-16-9.mp4" type="video/mp4" />
+          </video>
         </div>
         <div className="hero-scrim" />
 
