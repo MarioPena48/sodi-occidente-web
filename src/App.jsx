@@ -248,10 +248,17 @@ export default function App() {
       {/* SECTION 1: FULL-BLEED CINEMATIC HERO */}
       <section className="hero" id="inicio" ref={heroRef}>
         <motion.div className="hero-bg" style={{ y: heroImgY }}>
-          <img
-            src="./images/hero-tequila-sprinter.jpg"
-            alt="Camioneta Mercedes-Benz Sprinter SODI en los campos de agave de Tequila, Jalisco"
-          />
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="./images/hero-tequila-sprinter.jpg"
+            aria-label="Camioneta ejecutiva SODI de Occidente en Tequila, Jalisco"
+          >
+            <source src="./hero-video-sodi.mp4" type="video/mp4" />
+          </video>
         </motion.div>
         <div className="hero-scrim" />
 
