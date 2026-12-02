@@ -247,7 +247,7 @@ export default function App() {
             poster="./images/hero-tequila-sprinter.jpg"
             aria-label="Camioneta ejecutiva SODI de Occidente en Tequila, Jalisco"
           >
-            <source src="./hero-video-sodi.mp4" type="video/mp4" />
+            <source src="./hero-video-sodi.mp4?v=2" type="video/mp4" />
           </video>
         </div>
         <div className="hero-scrim" />
