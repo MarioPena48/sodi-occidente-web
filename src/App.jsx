@@ -247,7 +247,7 @@ export default function App() {
 
       {/* SECTION 1: FULL-BLEED CINEMATIC HERO */}
       <section className="hero" id="inicio" ref={heroRef}>
-        <motion.div className="hero-bg" style={{ y: heroImgY }}>
+        <div className="hero-bg">
           <video
             autoPlay
             muted
@@ -259,7 +259,7 @@ export default function App() {
           >
             <source src="./hero-video-sodi.mp4" type="video/mp4" />
           </video>
-        </motion.div>
+        </div>
         <div className="hero-scrim" />
 
         <div className="container hero-content">
