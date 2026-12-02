@@ -239,6 +239,7 @@ export default function App() {
       <section className="hero" id="inicio">
         <div className="hero-bg">
           <video
+            className="hero-desktop-video"
             autoPlay
             muted
             loop
@@ -249,6 +250,11 @@ export default function App() {
           >
             <source src="./sodi-viodeo-hero.mp4" type="video/mp4" />
           </video>
+          <img
+            className="hero-mobile-img"
+            src="./images/hero-mobile-sodi.jpg"
+            alt="Camioneta ejecutiva SODI de Occidente en los campos de agave de Tequila, Jalisco"
+          />
         </div>
         <div className="hero-scrim" />
 

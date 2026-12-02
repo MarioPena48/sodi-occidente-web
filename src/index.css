@@ -320,6 +320,10 @@ img {
   -webkit-backface-visibility: hidden;
 }
 
+.hero-mobile-img {
+  display: none !important;
+}
+
 .hero-scrim {
   position: absolute;
   inset: 0;
@@ -1282,6 +1286,17 @@ img {
 @media (max-width: 780px) {
   .container {
     padding: 0 20px;
+  }
+  .hero-desktop-video {
+    display: none !important;
+  }
+  .hero-mobile-img {
+    display: block !important;
+    object-position: center 55%;
+  }
+  .hero-scrim {
+    background:
+      linear-gradient(180deg, rgba(11, 11, 13, 0.72) 0%, rgba(11, 11, 13, 0.25) 42%, rgba(11, 11, 13, 0.15) 64%, rgba(11, 11, 13, 0.88) 100%);
   }
   .nav-links {
     display: none;
