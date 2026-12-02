@@ -1,9 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import {
   AnimatePresence,
   motion,
-  useScroll,
-  useTransform,
 } from "framer-motion";
 import {
   ArrowRight,
@@ -62,14 +60,6 @@ export default function App() {
   );
   const [notes, setNotes] = useState("");
   const [submittedMsg, setSubmittedMsg] = useState("");
-
-  // Hero subtle parallax
-  const heroRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: heroRef,
-    offset: ["start start", "end start"],
-  });
-  const heroImgY = useTransform(scrollYProgress, [0, 1], ["0%", "14%"]);
 
   useEffect(() => {
     const t = setTimeout(() => setLoading(false), 950);
@@ -246,7 +236,7 @@ export default function App() {
       </AnimatePresence>
 
       {/* SECTION 1: FULL-BLEED CINEMATIC HERO */}
-      <section className="hero" id="inicio" ref={heroRef}>
+      <section className="hero" id="inicio">
         <div className="hero-bg">
           <video
             autoPlay
